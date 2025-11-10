@@ -1,0 +1,13 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "description": "Simple CLI that fetches current weather for a given city using Open-Meteo APIs (no API key)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["weather","cli","open-meteo"],
+  "author": "",
+  "license": "MIT"
+}
